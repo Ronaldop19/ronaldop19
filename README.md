@@ -4,7 +4,7 @@
 - 📖 Back-end developer
 - 📫 How to reach me: ronaldop.amorim@hotmail.com
 
-I'm a Back-End Developer with strong experience in building scalable and maintainable APIs using Java, Spring Boot, and Quarkus. I specialize in designing microservices architectures, integrating systems through RESTful APIs, and ensuring clean, efficient code.
+I'm a Software Engineer and FullStack Developer with strong experience in building scalable and maintainable APIs using Java, C#, Node, React, Angular and Python. I specialize in designing microservices architectures, integrating systems through RESTful APIs, and ensuring clean, efficient code.
 
 I’ve worked on projects involving:
 
