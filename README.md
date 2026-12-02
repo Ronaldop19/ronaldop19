@@ -8,9 +8,9 @@ I'm a Back-End Developer with strong experience in building scalable and maintai
 
 I’ve worked on projects involving:
 
-Java + Spring Boot for API development and database integration
+Java + Spring Boot / C# / NodeJS for API development and database integration
 
-Quarkus for lightweight and high-performance microservices
+Quarkus or .NET for lightweight and high-performance microservices
 
 Automation tasks using Python and Selenium
 
